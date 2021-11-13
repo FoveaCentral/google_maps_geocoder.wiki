@@ -1,5 +1,3 @@
-# Governance
-
 <!-- SPDX-License-Identifier: (MIT OR CC-BY-3.0+) -->
 
 This document briefly describes "how we make decisions" for `GoogleMapsGeocoder`.
