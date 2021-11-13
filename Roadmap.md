@@ -13,7 +13,7 @@ Issues marked as "next" are also considered higher priority.
 
 ## General changes to expect in the future
 
-The following are general goals in the 1-2 year horizon:
+The following are general goals in the next year or two:
 
 * regular security patches as Dependabot makes them available
 * silver-level compliance with [CII Best Practices](https://bestpractices.coreinfrastructure.org/en/projects/92/edit?criteria_level=1)
