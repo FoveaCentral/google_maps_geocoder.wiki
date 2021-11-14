@@ -23,19 +23,3 @@ We expect people to focus on improving the project, not attacking other people. 
 ## Current people
 
 The current technical lead is the project author, Roderick Monje.
-
-## See also
-
-Project participation and interface:
-
-* [CONTRIBUTING.md](../CONTRIBUTING.md) - How to contribute to this project
-* [INSTALL.md](INSTALL.md) - How to install/quick start
-* [roadmap.md](roadmap.md) - Overall direction of the project
-
-Development processes and security:
-
-* [requirements.md](requirements.md) - Requirements (what's it supposed to do?)
-* [design.md](design.md) - Architectural design information
-* [implementation.md](implementation.md) - Implementation notes
-* [testing.md](testing.md) - Information on testing
-* [security.md](security.md) - Why it's adequately secure (assurance case)
