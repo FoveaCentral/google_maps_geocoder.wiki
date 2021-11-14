@@ -8,7 +8,7 @@ Upon initialization, `GoogleMapsGeocoder`:
 
 1. requests the Google Maps API to geocode the given address
 2. parses the results
-3. makes the results available via standard getters
+3. makes the results available via [standard getters](https://github.com/ivanoblomov/google_maps_geocoder#api)
 
 For example, to get the complete, formatted address:
 
