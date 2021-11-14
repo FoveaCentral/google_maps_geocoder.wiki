@@ -37,3 +37,9 @@ chez_barack.state_long_name
 chez_barack.state_short_name
  => "DC"
 ```
+
+For more information, review the gem's [unit test](https://github.com/ivanoblomov/google_maps_geocoder/blob/master/spec/lib/google_maps_geocoder_spec.rb), which can also be run via:
+
+```bash
+bundle ex rspec -f d
+```
