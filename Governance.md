@@ -22,4 +22,4 @@ We expect people to focus on improving the project, not attacking other people. 
 
 ## Current people
 
-The current technical lead is the project author, Roderick Monje who shares admin rights with Olle Jonsson.
+The current technical lead is the project author, Roderick Monje, who shares admin rights with Olle Jonsson.
