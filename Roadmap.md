@@ -16,4 +16,4 @@ Issues marked as "next" are also considered higher priority.
 The following are general goals in the next year or two:
 
 * regular security patches as Dependabot makes them available
-* silver-level compliance with [CII Best Practices](https://bestpractices.coreinfrastructure.org/en/projects/92/edit?criteria_level=1)
+* silver-level compliance with [CII Best Practices](https://bestpractices.coreinfrastructure.org/en/projects/92?criteria_level=1)
