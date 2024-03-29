@@ -1,13 +1,13 @@
 To release a new version of the gem:
 
-1. Search and replace old version with new version.
+1. Search and replace old version number with new.
 2. Commit changes.
-3. Tag 2 with new version number.
+3. Tag 2 with version from 1.
 4. Build gem:
     ```bash
     gem build google_maps_geocoder.gemspec
     ```
-5. Push gem (with version number from 3):
+5. Push gem (with version from 1):
     ```bash
     gem push google_maps_geocoder-1.0.0.gem
     ```
