@@ -1,4 +1,4 @@
-Release Runbook
+To release a new version of the gem:
 
 1. Search and replace old version with new version.
 2. Commit changes.
