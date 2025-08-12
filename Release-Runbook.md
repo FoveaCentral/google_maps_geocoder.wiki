@@ -5,7 +5,7 @@ To release a new version of the gem:
 1. Search and replace old version number with new.
 2. Commit changes.
 3. Open a PR and merge.
-4. Tag 2 with version from 1.
+4. Tag 3 with version from 1.
 5. Build gem using RubyGems credentials:
     ```bash
     gem build google_maps_geocoder.gemspec
